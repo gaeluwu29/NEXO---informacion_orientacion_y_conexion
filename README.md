@@ -33,10 +33,14 @@ La plataforma tiene fines informativos y orientativos. No realiza diagnósticos,
 - CSS3
 - JavaScript
 - PHP
-- MariaDB
 
 ## 📚 Proyecto académico
 
 Nexo es un proyecto desarrollado en el contexto de la carrera de Ingeniería de Software de la Universidad Autónoma de Yucatán (UADY), con el propósito de aplicar conocimientos de desarrollo web, bases de datos, arquitectura de software y diseño de interfaces en una plataforma con una finalidad social.
 **Nexo — Información, orientación y conexión.**
+
+## integrantes del equipo 
+- [Gael Uyuumil Cordero Chavez](https://github.com/gaeluwu29)
+- [Alan Jesus Kuyoc Itza](https://github.com/kuyocitza-dev)
+- [Ruben Alejandro Sancen Pech](https://github.com/Rubensancen)
 
