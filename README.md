@@ -1,4 +1,6 @@
-# Nexo
+# NEXO
+
+![LogoNexo](imagenes/LogoNexo.jpg)
 
 ### Un espacio para informarte, orientarte y conectar con recursos de salud mental.
 
