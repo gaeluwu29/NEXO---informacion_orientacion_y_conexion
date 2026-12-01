@@ -1,7 +1,7 @@
 # NEXO
 
 <p align="center">
-  <img src="imagenes/LogoNexo.jpg" alt="Descripción" width="500">
+  <img src="imagenes/LogoNexo.jpg" alt="Descripción" width="300">
 </p>
 
 ### Un espacio para informarte, orientarte y conectar con recursos de salud mental.
