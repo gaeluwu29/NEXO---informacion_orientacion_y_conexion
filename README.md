@@ -1,6 +1,8 @@
 # NEXO
 
-![LogoNexo](imagenes/LogoNexo.jpg)
+<p align="center">
+  <img src="imagenes/LogoNexo.jpg" alt="Descripción" width="500">
+</p>
 
 ### Un espacio para informarte, orientarte y conectar con recursos de salud mental.
 
