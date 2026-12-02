@@ -8,7 +8,7 @@
 
 **Nexo** es una plataforma web enfocada en la divulgación, orientación y acceso a recursos relacionados con la salud mental. Su propósito es reunir en un solo lugar información confiable, herramientas de autoevaluación y alternativas de atención psicológica, facilitando que las personas encuentren recursos que puedan ayudarles a comprender mejor su bienestar emocional.
 
-## 🌱 ¿Qué ofrece Nexo?
+## ¿Qué ofrece Nexo?
 
 - **Biblioteca de artículos:** contenido educativo sobre ansiedad, depresión, estrés, bienestar emocional, relaciones interpersonales, autocuidado y otros temas relacionados con la salud mental.
 - **Instrumentos de autoevaluación:** cuestionarios estandarizados como PHQ-9, GAD-7 y WHO-5, diseñados para ofrecer una orientación inicial sobre distintos aspectos del bienestar emocional.
@@ -17,13 +17,13 @@
 - **Herramientas de autocuidado:** ejercicios de respiración, técnicas de relajación, actividades de reflexión y otros recursos prácticos.
 - **Libros y guías recomendadas:** catálogo de materiales educativos y recursos complementarios para profundizar en temas de salud mental.
 
-## 🎯 Nuestra finalidad
+## Nuestra finalidad
 
 Facilitar el acceso a información y recursos de salud mental, reduciendo las barreras que pueden dificultar que una persona encuentre orientación o conozca las alternativas de atención disponibles.
 
 Creemos que disponer de información clara y recursos accesibles puede ser un primer paso importante para buscar apoyo.
 
-## 🔒 Privacidad y responsabilidad
+## Privacidad y responsabilidad
 
 Nexo considera la privacidad como parte fundamental de su diseño.
 
@@ -31,16 +31,16 @@ Los instrumentos de autoevaluación están planteados para calcular sus resultad
 
 La plataforma tiene fines informativos y orientativos. No realiza diagnósticos, no sustituye la atención profesional y no pretende reemplazar tratamientos psicológicos o psiquiátricos.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - HTML5
 - CSS3
 - JavaScript
 - PHP
 
-## 📚 Proyecto académico
+## Proyecto académico
 
-Nexo es un proyecto desarrollado en el contexto de la carrera de Ingeniería de Software de la Universidad Autónoma de Yucatán (UADY), con el propósito de aplicar conocimientos de desarrollo web, bases de datos, arquitectura de software y diseño de interfaces en una plataforma con una finalidad social.
+Nexo es un proyecto desarrollado en el contexto de la carrera de Ingeniería de Software en la Unidad Multidisciplinaria Tizimin de la Universidad Autónoma de Yucatán (UADY), con el propósito de aplicar conocimientos de desarrollo web, bases de datos, arquitectura de software y diseño de interfaces en una plataforma con una finalidad social.
 **Nexo — Información, orientación y conexión.**
 
 ## Pagina web
