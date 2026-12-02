@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f9fc;
+    color: #333;
+}
+
+/* Encabezado estilo index */
+.admin-header {
+    background-color: #ffffff;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e1ecf4;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #3170ae;
+}
+
+.admin-header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.admin-header nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.admin-header nav a:hover {
+    color: #3170ae;
+}
+
+.btn-salir {
+    background-color: #c0392b;
+    color: #ffffff !important;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-salir:hover {
+    background-color: #a93226;
+}
+
+/* Contenedor principal */
+.admin-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Tarjetas */
+.card-admin {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #e1ecf4;
+    margin-bottom: 25px;
+}
+
+.card-admin h2 {
+    margin-top: 0;
+    color: #3170ae;
+    font-size: 20px;
+    border-bottom: 2px solid #eaf7ff;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* Alertas */
+.alerta-exito {
+    background: linear-gradient(to right, #eaf7ff, #e8fbf8);
+    color: #245987;
+    padding: 14px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #cce6f4;
+    font-size: 14px;
+}
+
+/* Formularios */
+.form-inline, .form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.form-inline input, 
+.form-inline select, 
+.form-grid input, 
+.form-grid textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #333;
+    font-size: 14px;
+}
+
+.form-inline input:focus, 
+.form-inline select:focus, 
+.form-grid input:focus, 
+.form-grid textarea:focus {
+    outline: none;
+    border-color: #3170ae;
+}
+
+.form-grid textarea {
+    width: 100%;
+}
+
+.form-rol {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.acciones-fila {
+    display: flex;
+    gap: 8px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #eaeff5;
+    text-align: left;
+}
+
+th {
+    background: linear-gradient(to right, #eaf7ff, #e8fbf8);
+    color: #3170ae;
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background-color: #f9fcfe;
+}
+
+/* Botones estilo index */
+button {
+    cursor: pointer;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.btn-primario {
+    background-color: #3170ae;
+}
+
+.btn-primario:hover {
+    background-color: #245987;
+}
+
+.btn-secundario {
+    background-color: #ffffff;
+    color: #3170ae;
+    border: 1px solid #3170ae;
+}
+
+.btn-secundario:hover {
+    background-color: #eaf7ff;
+}
+
+.btn-peligro {
+    background-color: #c0392b;
+}
+
+.btn-peligro:hover {
+    background-color: #a93226;
+}

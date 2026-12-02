@@ -1,0 +1,619 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-azul-noche: #0B141E;
+    --tarjeta-glass: rgba(20, 41, 52, 0.58);
+    --tarjeta-glass-hover: rgba(27, 55, 68, 0.72);
+    --acento-turquesa: #5CE1CE;
+    --acento-turquesa-hover: #7DF0DF;
+    --acento-glow: rgba(92, 225, 206, 0.25);
+    --texto-principal: #F0F6FA;
+    --texto-secundario: #8EA3B2;
+    --borde-glass: rgba(255, 255, 255, 0.09);
+    --borde-turquesa: rgba(92, 225, 206, 0.35);
+
+    /* Tonos de emergencia adaptados a fondo oscuro */
+    --rojo-urgencia: #FF5C5C;
+    --rojo-urgencia-hover: #FF7878;
+    --rojo-glow: rgba(255, 92, 92, 0.28);
+    --rojo-fondo: rgba(255, 92, 92, 0.1);
+    --rojo-borde: rgba(255, 92, 92, 0.35);
+
+    --redondeo: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-azul-noche);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(18, 68, 72, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(14, 78, 70, 0.45) 0%, transparent 50%),
+        linear-gradient(135deg, #0B141E 0%, #10242E 50%, #0D2627 100%);
+    background-attachment: fixed;
+    color: var(--texto-principal);
+    line-height: 1.55;
+    min-height: 100vh;
+}
+
+.contenedor {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Encabezado y navegación */
+.encabezado {
+    background-color: rgba(13, 25, 36, 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    color: var(--texto-principal);
+    padding: 16px 6%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--borde-glass);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.marca {
+    display: flex;
+    flex-direction: column;
+}
+
+.marca-nombre {
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.marca-nombre::before {
+    content: "";
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 4px;
+    background-color: var(--acento-turquesa);
+    box-shadow: 0 0 14px var(--acento-turquesa);
+}
+
+.marca-lema {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    margin-top: 2px;
+}
+
+.navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.navegacion a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.navegacion a:hover,
+.navegacion a.enlace-activo {
+    background-color: rgba(92, 225, 206, 0.12);
+    color: var(--acento-turquesa);
+}
+
+/* Aviso superior de acompañamiento */
+.aviso-acompanamiento {
+    background: linear-gradient(90deg, rgba(92, 225, 206, 0.12) 0%, rgba(16, 42, 50, 0.7) 100%);
+    border-bottom: 1px solid var(--borde-turquesa);
+    padding: 14px 0;
+    color: var(--texto-principal);
+}
+
+.aviso-acompanamiento p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--acento-turquesa);
+}
+
+/* Portada de la sección */
+.portada-ayuda {
+    background: rgba(13, 25, 36, 0.35);
+    border-bottom: 1px solid var(--borde-glass);
+    padding: 42px 0;
+}
+
+.portada-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.portada-texto {
+    max-width: 720px;
+}
+
+.portada-texto h1 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--texto-principal);
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+}
+
+.portada-texto p {
+    margin: 0;
+    font-size: 15.5px;
+    color: var(--texto-secundario);
+}
+
+.boton-emergencia {
+    display: inline-block;
+    background-color: var(--rojo-urgencia);
+    color: #0B141E;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 13px 20px;
+    border-radius: 11px;
+    box-shadow: 0 0 20px var(--rojo-glow);
+    transition: all 0.25s ease;
+}
+
+.boton-emergencia:hover,
+.boton-emergencia:focus {
+    background-color: var(--rojo-urgencia-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 0 28px rgba(255, 92, 92, 0.45);
+    outline: none;
+}
+
+/* Caja destacada: Emergencias 911 */
+.caja-emergencia {
+    margin-top: 32px;
+    background: linear-gradient(145deg, rgba(65, 22, 28, 0.65) 0%, rgba(36, 18, 24, 0.72) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--rojo-borde);
+    border-left: 5px solid var(--rojo-urgencia);
+    border-radius: var(--redondeo);
+    padding: 26px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+.emergencia-detalle {
+    max-width: 660px;
+}
+
+.etiqueta-urgente {
+    display: inline-block;
+    background-color: rgba(255, 92, 92, 0.18);
+    border: 1px solid rgba(255, 92, 92, 0.35);
+    color: #FF8B8B;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.emergencia-detalle h2 {
+    margin: 4px 0 8px 0;
+    color: var(--texto-principal);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.emergencia-detalle p {
+    margin: 0;
+    color: #D8B4B8;
+    font-size: 14.5px;
+}
+
+.emergencia-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.telefono-grande {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--rojo-urgencia);
+    text-shadow: 0 0 18px var(--rojo-glow);
+    line-height: 1;
+}
+
+.grupo-acciones {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.boton-llamar-urgente {
+    background-color: var(--rojo-urgencia);
+    color: #0B141E;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 0 18px var(--rojo-glow);
+    transition: all 0.25s ease;
+}
+
+.boton-llamar-urgente:hover,
+.boton-llamar-urgente:focus {
+    background-color: var(--rojo-urgencia-hover);
+    transform: translateY(-1px);
+}
+
+/* Bloques generales */
+.bloque-seccion {
+    margin-top: 42px;
+}
+
+.cabecera-bloque h2 {
+    margin: 0 0 6px 0;
+    color: var(--texto-principal);
+    font-size: 23px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecera-bloque h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--acento-turquesa);
+    box-shadow: 0 0 10px var(--acento-turquesa);
+}
+
+.cabecera-bloque p {
+    margin: 0 0 20px 0;
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+/* Categorías de atención */
+.rejilla-categorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.tarjeta-categoria {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.62) 0%, rgba(15, 38, 42, 0.62) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--borde-glass);
+    border-radius: var(--redondeo);
+    padding: 20px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.tarjeta-categoria:hover,
+.tarjeta-categoria:focus {
+    border-color: var(--borde-turquesa);
+    transform: translateY(-3px);
+    outline: none;
+}
+
+.tarjeta-categoria.seleccionada {
+    background: linear-gradient(145deg, rgba(30, 68, 78, 0.78) 0%, rgba(20, 56, 58, 0.78) 100%);
+    border-color: var(--acento-turquesa);
+    box-shadow: 0 0 24px rgba(92, 225, 206, 0.16);
+}
+
+.icono-categoria {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.tarjeta-categoria h3 {
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--texto-principal);
+}
+
+.tarjeta-categoria p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--texto-secundario);
+}
+
+/* Tarjetas de recursos */
+.rejilla-recursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-recurso {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.65) 0%, rgba(15, 38, 42, 0.65) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--borde-glass);
+    border-radius: var(--redondeo);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tarjeta-recurso:hover {
+    transform: translateY(-3px);
+    border-color: var(--borde-turquesa);
+}
+
+.etiquetas-recurso {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.etiqueta {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background-color: rgba(92, 225, 206, 0.14);
+    color: var(--acento-turquesa);
+    border: 1px solid rgba(92, 225, 206, 0.3);
+}
+
+.etiqueta-pendiente {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--texto-secundario);
+    border: 1px solid var(--borde-glass);
+}
+
+.tarjeta-recurso h3 {
+    margin: 4px 0 8px 0;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--texto-principal);
+}
+
+.tarjeta-recurso .descripcion-recurso {
+    margin: 0 0 14px 0;
+    font-size: 14px;
+    color: var(--texto-secundario);
+}
+
+.datos-recurso {
+    list-style: none;
+    padding: 12px 0;
+    margin: 0 0 14px 0;
+    border-top: 1px solid var(--borde-glass);
+    border-bottom: 1px solid var(--borde-glass);
+    font-size: 13.5px;
+    color: #D2E0EA;
+}
+
+.datos-recurso li {
+    margin-bottom: 5px;
+}
+
+.datos-recurso li:last-child {
+    margin-bottom: 0;
+}
+
+.telefono-recurso {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--acento-turquesa);
+    margin-bottom: 14px;
+}
+
+.acciones-tarjeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.boton-llamar {
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 0 16px var(--acento-glow);
+    transition: all 0.25s ease;
+}
+
+.boton-llamar:hover,
+.boton-llamar:focus {
+    background-color: var(--acento-turquesa-hover);
+    transform: translateY(-1px);
+}
+
+.boton-copiar {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--texto-principal);
+    border: 1px solid var(--borde-glass);
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.boton-copiar:hover,
+.boton-copiar:focus {
+    background-color: rgba(92, 225, 206, 0.14);
+    border-color: var(--borde-turquesa);
+    color: var(--acento-turquesa);
+}
+
+.enlace-oficial {
+    color: var(--acento-turquesa);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 8px 6px;
+    align-self: center;
+}
+
+.enlace-oficial:hover {
+    text-decoration: underline;
+}
+
+/* Sección de recursos estatales */
+.caja-estatal {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.62) 0%, rgba(15, 38, 42, 0.62) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--borde-glass);
+    border-radius: var(--redondeo);
+    padding: 26px;
+}
+
+.barra-filtros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+    padding: 18px;
+    background-color: rgba(11, 20, 30, 0.55);
+    border: 1px solid var(--borde-glass);
+    border-radius: 14px;
+}
+
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-filtro label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--acento-turquesa);
+}
+
+.campo-filtro select {
+    padding: 11px 13px;
+    border: 1px solid var(--borde-glass);
+    border-radius: 10px;
+    background-color: rgba(16, 36, 46, 0.85);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.campo-filtro select:focus {
+    outline: none;
+    border-color: var(--acento-turquesa);
+}
+
+/* Acceso flotante a emergencias */
+.acceso-flotante {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background-color: var(--rojo-urgencia);
+    color: #0B141E;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 6px 24px var(--rojo-glow);
+    z-index: 900;
+    transition: all 0.25s ease;
+}
+
+.acceso-flotante:hover,
+.acceso-flotante:focus {
+    background-color: var(--rojo-urgencia-hover);
+    transform: translateY(-2px);
+}
+
+/* Notificación al copiar */
+.notificacion-copiado {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    font-weight: 700;
+    padding: 11px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    box-shadow: 0 8px 24px var(--acento-glow);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+    z-index: 1000;
+}
+
+.notificacion-copiado.visible {
+    opacity: 1;
+}
+
+/* Pie de página informativo */
+.pie-informativo {
+    margin-top: 52px;
+    background-color: rgba(11, 20, 30, 0.7);
+    border-top: 1px solid var(--borde-glass);
+    padding: 26px 0 65px 0;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+@media (max-width: 680px) {
+    .emergencia-contacto {
+        align-items: flex-start;
+    }
+    .portada-texto h1 {
+        font-size: 25px;
+    }
+}

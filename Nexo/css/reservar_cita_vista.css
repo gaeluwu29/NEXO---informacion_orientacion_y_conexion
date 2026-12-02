@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-azul-noche: #0B141E;
+    --tarjeta-glass: rgba(20, 41, 52, 0.65);
+    --acento-turquesa: #5CE1CE;
+    --acento-turquesa-hover: #7DF0DF;
+    --acento-glow: rgba(92, 225, 206, 0.25);
+    --texto-principal: #F0F6FA;
+    --texto-secundario: #8EA3B2;
+    --borde-glass: rgba(255, 255, 255, 0.09);
+    --borde-turquesa: rgba(92, 225, 206, 0.35);
+    --rojo-urgencia: #FF5C5C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-azul-noche);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(18, 68, 72, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(14, 78, 70, 0.45) 0%, transparent 50%),
+        linear-gradient(135deg, #0B141E 0%, #10242E 50%, #0D2627 100%);
+    background-attachment: fixed;
+    color: var(--texto-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px 16px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 470px;
+}
+
+.formulario {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.68) 0%, rgba(15, 38, 42, 0.68) 100%);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--borde-glass);
+    padding: 36px 32px;
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.42);
+    text-align: center;
+}
+
+.formulario h1 {
+    color: var(--texto-principal);
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: -0.4px;
+}
+
+.descripcion {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.formulario h3 {
+    color: var(--acento-turquesa);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--texto-principal);
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+select,
+.formulario input[type="date"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--borde-glass);
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 14.5px;
+    color: var(--texto-principal);
+    background-color: rgba(11, 20, 30, 0.65);
+    color-scheme: dark;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select {
+    margin-bottom: 24px;
+    cursor: pointer;
+}
+
+select option {
+    background-color: #10242E;
+    color: var(--texto-principal);
+}
+
+.formulario input[type="date"] {
+    margin: 6px 0 18px;
+}
+
+select:focus,
+.formulario input[type="date"]:focus {
+    outline: none;
+    border-color: var(--acento-turquesa);
+    box-shadow: 0 0 0 3px rgba(92, 225, 206, 0.15);
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-reservar {
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    border: none;
+    padding: 13px 18px;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0 18px var(--acento-glow);
+    transition: all 0.25s ease;
+}
+
+.btn-reservar:hover {
+    background-color: var(--acento-turquesa-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 0 26px rgba(92, 225, 206, 0.45);
+}
+
+.btn-cancelar {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--borde-glass);
+    color: var(--texto-principal);
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 18px;
+    border-radius: 11px;
+    font-size: 14.5px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-cancelar:hover {
+    background-color: rgba(92, 225, 206, 0.12);
+    border-color: var(--borde-turquesa);
+    color: var(--acento-turquesa);
+}
+
+/* Botón para consultar horarios */
+.btn-consultar {
+    width: 100%;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+    background-color: rgba(92, 225, 206, 0.14);
+    border: 1px solid var(--borde-turquesa);
+    color: var(--acento-turquesa);
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-consultar:hover {
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    box-shadow: 0 0 18px var(--acento-glow);
+}
+
+/* Mensajes */
+.mensaje-exito {
+    display: none;
+    margin-top: 20px;
+    padding: 13px 16px;
+    background-color: rgba(92, 225, 206, 0.14);
+    border: 1px solid var(--borde-turquesa);
+    color: var(--acento-turquesa);
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.mensaje-error {
+    background-color: rgba(255, 92, 92, 0.14);
+    border: 1px solid rgba(255, 92, 92, 0.35);
+    color: #FF8B8B;
+    padding: 13px 16px;
+    border-radius: 11px;
+    margin: 15px 0;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Cuando no hay horarios */
+.sin-horarios {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin: 16px 0;
+    text-align: center;
+}

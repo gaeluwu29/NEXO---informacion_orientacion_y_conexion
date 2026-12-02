@@ -1,0 +1,526 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* VARIABLES GENERALES */
+:root {
+    --bg-azul-noche: #0B141E;
+    --tarjeta-glass: rgba(20, 41, 52, 0.62);
+    --acento-turquesa: #5CE1CE;
+    --acento-turquesa-hover: #7DF0DF;
+    --acento-glow: rgba(92, 225, 206, 0.25);
+    --texto-principal: #F0F6FA;
+    --texto-secundario: #8EA3B2;
+    --borde-glass: rgba(255, 255, 255, 0.09);
+    --borde-turquesa: rgba(92, 225, 206, 0.35);
+    --sombra: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+
+/* REGLAS GENERALES */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-azul-noche);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(18, 68, 72, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(14, 78, 70, 0.45) 0%, transparent 50%),
+        linear-gradient(135deg, #0B141E 0%, #10242E 50%, #0D2627 100%);
+    background-attachment: fixed;
+    color: var(--texto-principal);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: rgba(13, 25, 36, 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--borde-glass);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.contenedor-nav {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-titulo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--texto-principal);
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-titulo::before {
+    content: "";
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 4px;
+    background-color: var(--acento-turquesa);
+    box-shadow: 0 0 14px var(--acento-turquesa);
+}
+
+.logo-subtitulo {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    margin-top: 4px;
+}
+
+.menu-enlaces {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.enlace-nav {
+    text-decoration: none;
+    color: var(--texto-secundario);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.enlace-nav:hover {
+    color: var(--acento-turquesa);
+    background-color: rgba(92, 225, 206, 0.12);
+}
+
+
+/* BOTONES */
+.btn-borde,
+.btn-solido {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-borde {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--texto-principal);
+    border: 1px solid var(--borde-glass);
+}
+
+.btn-solido {
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    border: 1px solid var(--acento-turquesa);
+    box-shadow: 0 0 18px var(--acento-glow);
+}
+
+.btn-borde:hover {
+    background-color: rgba(92, 225, 206, 0.12);
+    border-color: var(--borde-turquesa);
+    color: var(--acento-turquesa);
+}
+
+.btn-solido:hover {
+    background-color: var(--acento-turquesa-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 0 26px rgba(92, 225, 206, 0.45);
+}
+
+
+/* CABECERA DEL PERFIL */
+.hero-perfil {
+    background: rgba(13, 25, 36, 0.35);
+    border-bottom: 1px solid var(--borde-glass);
+    padding: 38px 24px 44px;
+}
+
+.contenedor-principal {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.btn-volver {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--acento-turquesa);
+    font-size: 13.5px;
+    font-weight: 600;
+    background-color: rgba(92, 225, 206, 0.12);
+    border: 1px solid var(--borde-turquesa);
+    padding: 7px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    transition: all 0.25s ease;
+}
+
+.btn-volver:hover {
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    box-shadow: 0 0 16px var(--acento-glow);
+}
+
+.datos-principales {
+    padding: 6px 0;
+}
+
+.nombre-psicologo {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--texto-principal);
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+}
+
+.datos-profesionales {
+    color: var(--texto-secundario);
+    font-size: 14.5px;
+    margin-top: 8px;
+}
+
+.etiquetas-hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.etiqueta {
+    background-color: rgba(92, 225, 206, 0.12);
+    border: 1px solid rgba(92, 225, 206, 0.3);
+    color: var(--acento-turquesa);
+    border-radius: 9px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* DISTRIBUCIÓN PRINCIPAL */
+.seccion-contenido {
+    max-width: 1150px;
+    margin: 36px auto 70px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1.75fr 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+/* TARJETAS */
+.tarjeta {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.65) 0%, rgba(15, 38, 42, 0.65) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--borde-glass);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: var(--sombra);
+}
+
+.tarjeta-titulo {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--texto-principal);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarjeta-titulo::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--acento-turquesa);
+    box-shadow: 0 0 10px var(--acento-turquesa);
+}
+
+.texto-descripcion {
+    color: #DCE8F0;
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.texto-descripcion:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ESPECIALIDADES */
+.grid-especialidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.item-especialidad {
+    background-color: rgba(11, 20, 30, 0.55);
+    border: 1px solid var(--borde-glass);
+    border-radius: 14px;
+    padding: 16px;
+    transition: border-color 0.2s ease;
+}
+
+.item-especialidad:hover {
+    border-color: var(--borde-turquesa);
+}
+
+.item-especialidad h3 {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--acento-turquesa);
+}
+
+.item-especialidad p {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    margin-top: 5px;
+}
+
+
+/* MODALIDAD Y UBICACIÓN */
+.grid-informacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.caja-info {
+    background-color: rgba(11, 20, 30, 0.55);
+    border: 1px solid var(--borde-glass);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.etiqueta-pequena {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--acento-turquesa);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.valor-destacado {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--texto-principal);
+}
+
+.detalle-secundario {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    margin-top: 5px;
+}
+
+
+/* COLUMNA DERECHA */
+.columna-derecha {
+    position: sticky;
+    top: 95px;
+}
+
+.tarjeta-cita {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.72) 0%, rgba(15, 38, 42, 0.72) 100%);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--borde-glass);
+    border-top: 4px solid var(--acento-turquesa);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: var(--sombra);
+}
+
+
+/* PRECIO */
+.caja-precio {
+    background-color: rgba(92, 225, 206, 0.1);
+    border: 1px solid var(--borde-turquesa);
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.precio-texto {
+    font-size: 13px;
+    color: var(--acento-turquesa);
+    font-weight: 700;
+}
+
+.precio-numero {
+    font-size: 32px;
+    color: var(--texto-principal);
+    font-weight: 800;
+    margin: 4px 0;
+}
+
+.precio-duracion {
+    font-size: 12.5px;
+    color: var(--texto-secundario);
+}
+
+
+/* HORARIOS */
+.titulo-horarios {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--texto-principal);
+    margin-bottom: 12px;
+}
+
+.lista-horarios {
+    list-style: none;
+    background-color: rgba(11, 20, 30, 0.55);
+    border: 1px solid var(--borde-glass);
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.fila-horario {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #DCE8F0;
+    border-bottom: 1px solid var(--borde-glass);
+}
+
+.fila-horario:last-child {
+    border-bottom: none;
+}
+
+.sin-servicio {
+    color: var(--texto-secundario);
+    opacity: 0.65;
+    font-style: italic;
+}
+
+
+/* ESPACIO DE CITAS */
+.seccion-citas {
+    margin-top: 22px;
+}
+
+.espacio-citas {
+    min-height: 110px;
+    padding: 16px;
+    margin-top: 15px;
+    background-color: rgba(11, 20, 30, 0.55);
+    border: 1px solid var(--borde-glass);
+    border-radius: 13px;
+    color: var(--texto-secundario);
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+.btn-reservar {
+    display: block;
+    width: 100%;
+    padding: 13px 18px;
+    margin-top: 20px;
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    border: none;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 18px var(--acento-glow);
+    transition: all 0.25s ease;
+}
+
+.btn-reservar:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.btn-reservar:not(:disabled):hover {
+    background-color: var(--acento-turquesa-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 0 26px rgba(92, 225, 206, 0.45);
+}
+
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: rgba(11, 20, 30, 0.7);
+    border-top: 1px solid var(--borde-glass);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 13px;
+    color: var(--texto-secundario);
+}
+
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 850px) {
+    .seccion-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .columna-derecha {
+        position: static;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-enlaces {
+        justify-content: center;
+    }
+
+    .grid-especialidades,
+    .grid-informacion {
+        grid-template-columns: 1fr;
+    }
+
+    .nombre-psicologo {
+        font-size: 25px;
+    }
+
+    .fila-horario {
+        flex-wrap: wrap;
+    }
+}

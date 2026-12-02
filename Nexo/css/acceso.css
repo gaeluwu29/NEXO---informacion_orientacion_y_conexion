@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-azul-noche: #0B141E;
+    --tarjeta-glass: rgba(20, 41, 52, 0.62);
+    --acento-turquesa: #5CE1CE;
+    --acento-turquesa-hover: #7DF0DF;
+    --acento-glow: rgba(92, 225, 206, 0.28);
+    --texto-principal: #F0F6FA;
+    --texto-secundario: #8EA3B2;
+    --borde-glass: rgba(255, 255, 255, 0.09);
+}
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--bg-azul-noche);
+    background-image: 
+        radial-gradient(circle at 20% 25%, rgba(18, 68, 72, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(14, 78, 70, 0.45) 0%, transparent 50%),
+        linear-gradient(135deg, #0B141E 0%, #10242E 50%, #0D2627 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.contenedor-acceso {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Formulario */
+.formulario-acceso {
+    background: linear-gradient(145deg, rgba(22, 43, 56, 0.68) 0%, rgba(15, 38, 42, 0.68) 100%);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--borde-glass);
+    padding: 38px 35px;
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.formulario-acceso h1 {
+    color: var(--texto-principal);
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: -0.4px;
+}
+
+.descripcion {
+    color: var(--texto-secundario);
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    color: var(--texto-principal);
+    font-size: 13.5px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo select {
+    padding: 13px 15px;
+    border: 1px solid var(--borde-glass);
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 14.5px;
+    color: var(--texto-principal);
+    outline: none;
+    background-color: rgba(11, 20, 30, 0.65);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo input::placeholder {
+    color: var(--texto-secundario);
+    opacity: 0.7;
+}
+
+.campo select {
+    cursor: pointer;
+}
+
+.campo select option {
+    background-color: #10242E;
+    color: var(--texto-principal);
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: var(--acento-turquesa);
+    box-shadow: 0 0 0 3px rgba(92, 225, 206, 0.15);
+}
+
+/* Botón */
+.formulario-acceso button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 11px;
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 4px;
+    box-shadow: 0 0 20px var(--acento-glow);
+    transition: all 0.25s ease;
+}
+
+.formulario-acceso button:hover {
+    background-color: var(--acento-turquesa-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 0 28px rgba(92, 225, 206, 0.45);
+}
+
+/* Enlace alternativo */
+.alternativa {
+    text-align: center;
+    margin-top: 25px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.alternativa a {
+    color: var(--acento-turquesa);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.alternativa a:hover {
+    color: var(--acento-turquesa-hover);
+    text-decoration: underline;
+}
+
+/* Mensajes de aviso */
+.mensaje {
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border-radius: 11px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.mensaje:empty {
+    display: none;
+}
+
+.mensaje.error {
+    background-color: rgba(248, 81, 73, 0.14);
+    border: 1px solid rgba(248, 81, 73, 0.35);
+    color: #ff8b82;
+}
+
+.mensaje.exito {
+    background-color: rgba(92, 225, 206, 0.14);
+    border: 1px solid rgba(92, 225, 206, 0.35);
+    color: var(--acento-turquesa);
+}
+
+/* Botón para ir al login */
+.boton-mensaje {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background-color: var(--acento-turquesa);
+    color: #08181A;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.boton-mensaje:hover {
+    background-color: var(--acento-turquesa-hover);
+    box-shadow: 0 0 18px var(--acento-glow);
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 480px) {
+    .formulario-acceso {
+        padding: 28px 22px;
+    }
+}
